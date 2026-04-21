@@ -1,0 +1,10 @@
+{
+  "name": "logisticai-dispatch",
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && node server.js",
+    "dev:client": "cd client && npx vite",
+    "build:client": "cd client && npx vite build"
+  }
+}
